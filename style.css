@@ -1,0 +1,35 @@
+.product {
+    border: 2px black solid;
+    margin: 20px;
+    padding: 20px;
+}
+
+.orders {
+    border: 2px rgb(167, 21, 21) solid;
+    margin: 20px;
+    padding: 20px;
+}
+
+h1 {
+    color: blueviolet;
+}
+
+h2 {
+    color: rgb(184, 12, 12);
+}
+
+h3 {
+    color: rgb(76, 0, 255);
+}
+
+h4 {
+    color: rgba(200, 83, 5, 0.763);
+}
+
+.price {
+    color: rgb(19, 90, 231);
+}
+
+.description {
+    color: rgb(98, 54, 22);
+}
